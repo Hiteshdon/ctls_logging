@@ -1,15 +1,15 @@
 name: ctls_logging
 description: High-performance columnar log storage system with adaptive tiering, compression, and intelligent query optimization for Dart/Flutter apps.
-version: 1.0.0
-homepage: https://github.com/eseal/ctls_logging
-repository: https://github.com/eseal/ctls_logging
-issue_tracker: https://github.com/eseal/ctls_logging/issues
+version: 1.0.1
+homepage: https://github.com/Hiteshdon/ctls_logging
+repository: https://github.com/Hiteshdon/ctls_logging
+issue_tracker: https://github.com/Hiteshdon/ctls_logging/issues
 
 environment:
   sdk: '>=3.0.0 <4.0.0'
 
 dependencies:
-  archive: ^3.6.1
+  archive: ^4.0.0
   crypto: ^3.0.6
   path: ^1.9.1
 

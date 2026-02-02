@@ -43,7 +43,7 @@ Or for development from source:
 dependencies:
   ctls_logging:
     git:
-      url: https://github.com/eseal/ctls_logging.git
+      url: https://github.com/Hiteshdon/ctls_logging.git
 ```
 
 ## Quick Start

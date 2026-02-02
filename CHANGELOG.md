@@ -2,6 +2,13 @@
 
 All notable changes to the CTLS Logging package.
 
+## [1.0.1] - Minor bug fixes
+
+### Fixed
+- Updated GitHub repository URLs to correct location
+- Upgraded `archive` dependency to ^4.0.0 for latest compatibility
+- Fixed dangling library doc comments for static analysis compliance
+
 ## [1.0.0] - Initial Public Release
 
 High-performance columnar time-series logging system for Dart/Flutter.
