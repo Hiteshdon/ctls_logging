@@ -174,9 +174,9 @@ flutter run
 
 <table>
   <tr>
-    <td><img src="screenshots/ctls_example_dashboard.png" alt="Dashboard" width="250"/></td>
-    <td><img src="screenshots/ctls_example_search.png" alt="Search" width="250"/></td>
-    <td><img src="screenshots/ctls_example_export.png" alt="Export" width="250"/></td>
+    <td><img src="https://github.com/Hiteshdon/ctls_logging/blob/eb582044f7d3af88e957ff9a0df3b5330248f5f6/screenshots/ctls_example_dashboard.png?raw=true" alt="Dashboard" width="250"/></td>
+    <td><img src="https://github.com/Hiteshdon/ctls_logging/blob/eb582044f7d3af88e957ff9a0df3b5330248f5f6/screenshots/ctls_example_search.png?raw=true" alt="Search" width="250"/></td>
+    <td><img src="https://github.com/Hiteshdon/ctls_logging/blob/eb582044f7d3af88e957ff9a0df3b5330248f5f6/screenshots/ctls_example_export.png?raw=true" alt="Export" width="250"/></td>
   </tr>
   <tr>
     <td align="center"><b>Dashboard</b><br/>Storage efficiency & performance metrics</td>
